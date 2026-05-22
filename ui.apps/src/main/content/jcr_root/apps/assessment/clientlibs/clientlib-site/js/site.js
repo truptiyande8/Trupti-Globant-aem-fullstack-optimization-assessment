@@ -1,2 +1,2 @@
-console.log("Assessment site clientlib loaded.");
+console.log(" Weather assessment site clientlib loaded.");
 
